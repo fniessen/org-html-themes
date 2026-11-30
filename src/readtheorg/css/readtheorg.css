@@ -378,6 +378,18 @@ code {
     white-space: nowrap;
 }
 
+.org-src-container code {
+    background: transparent;
+    border: 0;
+    color: inherit;
+    font-family: inherit;
+    font-size: inherit;
+    max-width: none;
+    overflow-x: visible;
+    padding: 0;
+    white-space: inherit;
+}
+
 .codeblock-example {
     border: 1px solid #e1e4e5;
     border-bottom: none;
