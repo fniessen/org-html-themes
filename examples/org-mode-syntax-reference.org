@@ -13,7 +13,7 @@
 #+SETUPFILE: ~/org/setup/html-theme-readtheorg-home.setup
 
 # LaTeX export.
-#+LATEX_CLASS: mcreport
+#+LATEX_CLASS: boostreport
 #+SETUPFILE: ~/org/setup/latex-listings.setup
 #+SETUPFILE: ~/org/setup/latex-admonitions.setup
 #+LATEX_HEADER: \usepackage{amssymb} % Required for examples using \checkmark, \square, etc.
