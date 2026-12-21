@@ -1,4 +1,4 @@
-.PHONY: help test
+.PHONY: help check test
 
 # Show available targets.
 help:
@@ -18,5 +18,9 @@ help:
 	} \
 	{ description = "" }' [Mm]akefile
 
+# Run all project checks.
+check: test
+
+# Run the regression tests.
 test:
 	sh tests/readtheorg-css.sh
